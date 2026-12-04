@@ -29,7 +29,7 @@ lifespan(app: FastAPI)
 
 ---
 
-<a href="../../../../../../app/main.py#L32"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/main.py#L37"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `read_root`
 

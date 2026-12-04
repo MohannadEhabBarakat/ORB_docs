@@ -136,6 +136,21 @@ update_dataset_labels(name: str, labelsmap: List[dict])
 
 <a href="../../../../../../app/routers/datasets.py#L191"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
+## <kbd>function</kbd> `update_worklist_mode`
+
+```python
+update_worklist_mode(name: str, body: WorklistModeUpdate)
+```
+
+
+
+
+
+
+---
+
+<a href="../../../../../../app/routers/datasets.py#L205"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
 ## <kbd>function</kbd> `get_survey_schema`
 
 ```python
@@ -149,7 +164,7 @@ get_survey_schema(name: str)
 
 ---
 
-<a href="../../../../../../app/routers/datasets.py#L200"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/routers/datasets.py#L214"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `update_survey_schema`
 
@@ -164,7 +179,7 @@ update_survey_schema(name: str, body: dict)
 
 ---
 
-<a href="../../../../../../app/routers/datasets.py#L211"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/routers/datasets.py#L225"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `validate_formio_submission`
 
@@ -179,12 +194,17 @@ validate_formio_submission(schema_components: list, submission_data: dict)
 
 ---
 
-<a href="../../../../../../app/routers/datasets.py#L235"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/routers/datasets.py#L249"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `get_survey_response`
 
 ```python
-get_survey_response(name: str, label_path: str)
+get_survey_response(
+    name: str,
+    label_path: Optional[str] = None,
+    case_name: Optional[str] = None,
+    token: Optional[str] = None
+)
 ```
 
 
@@ -194,12 +214,18 @@ get_survey_response(name: str, label_path: str)
 
 ---
 
-<a href="../../../../../../app/routers/datasets.py#L247"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/routers/datasets.py#L276"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `submit_survey_response`
 
 ```python
-submit_survey_response(name: str, label_path: str, body: dict)
+submit_survey_response(
+    name: str,
+    body: dict,
+    label_path: Optional[str] = None,
+    case_name: Optional[str] = None,
+    token: Optional[str] = None
+)
 ```
 
 
@@ -209,7 +235,7 @@ submit_survey_response(name: str, label_path: str, body: dict)
 
 ---
 
-<a href="../../../../../../app/routers/datasets.py#L274"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/routers/datasets.py#L327"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `download_all_survey_responses`
 

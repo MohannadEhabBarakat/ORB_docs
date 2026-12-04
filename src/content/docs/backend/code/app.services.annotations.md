@@ -44,7 +44,7 @@ get_my_annotations_filetree(token: str, annotation_path: str, dataset_name: str)
 
 ---
 
-<a href="../../../../../../app/services/annotations.py#L113"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/services/annotations.py#L115"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `get_annotations_filetree`
 
@@ -63,12 +63,31 @@ get_annotations_filetree(
 
 ---
 
-<a href="../../../../../../app/services/annotations.py#L156"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/services/annotations.py#L158"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `load_workitem`
 
 ```python
 load_workitem(token: str, workitem: AnnotatorWorkItem)
+```
+
+
+
+
+
+
+---
+
+<a href="../../../../../../app/services/annotations.py#L210"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+## <kbd>function</kbd> `load_case_workitem`
+
+```python
+load_case_workitem(
+    token: str,
+    workitems: list[AnnotatorWorkItem],
+    dataset_name: str
+)
 ```
 
 
