@@ -14,7 +14,7 @@ title: app.routers.datasets
 
 ---
 
-<a href="../../../../../../app/routers/datasets.py#L16"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/routers/datasets.py#L33"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `get_all_datasets`
 
@@ -29,7 +29,7 @@ get_all_datasets()
 
 ---
 
-<a href="../../../../../../app/routers/datasets.py#L45"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/routers/datasets.py#L62"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `create_dataset`
 
@@ -44,7 +44,7 @@ create_dataset(dataset: DatasetCreate)
 
 ---
 
-<a href="../../../../../../app/routers/datasets.py#L58"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/routers/datasets.py#L75"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `get_dataset`
 
@@ -59,7 +59,7 @@ get_dataset(name: str)
 
 ---
 
-<a href="../../../../../../app/routers/datasets.py#L88"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/routers/datasets.py#L105"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `delete_dataset`
 
@@ -74,7 +74,7 @@ delete_dataset(name: str)
 
 ---
 
-<a href="../../../../../../app/routers/datasets.py#L107"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/routers/datasets.py#L124"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `upload_to_dataset`
 
@@ -89,7 +89,91 @@ upload_to_dataset(name: str, file: UploadFile = File(PydanticUndefined))
 
 ---
 
-<a href="../../../../../../app/routers/datasets.py#L134"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/routers/datasets.py#L151"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+## <kbd>function</kbd> `init_chunked_dataset_upload`
+
+```python
+init_chunked_dataset_upload(name: str, body: ChunkedUploadInitRequest)
+```
+
+
+
+
+
+
+---
+
+<a href="../../../../../../app/routers/datasets.py#L166"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+## <kbd>function</kbd> `upload_dataset_chunk`
+
+```python
+upload_dataset_chunk(
+    name: str,
+    upload_id: str = Form(PydanticUndefined),
+    chunk_index: int = Form(PydanticUndefined),
+    file: UploadFile = File(PydanticUndefined)
+)
+```
+
+
+
+
+
+
+---
+
+<a href="../../../../../../app/routers/datasets.py#L183"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+## <kbd>function</kbd> `complete_chunked_dataset_upload`
+
+```python
+complete_chunked_dataset_upload(
+    name: str,
+    body: ChunkedUploadCompleteRequest,
+    background_tasks: BackgroundTasks
+)
+```
+
+
+
+
+
+
+---
+
+<a href="../../../../../../app/routers/datasets.py#L209"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+## <kbd>function</kbd> `get_chunked_dataset_upload_status`
+
+```python
+get_chunked_dataset_upload_status(name: str, upload_id: str)
+```
+
+
+
+
+
+
+---
+
+<a href="../../../../../../app/routers/datasets.py#L219"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+
+## <kbd>function</kbd> `abort_chunked_dataset_upload`
+
+```python
+abort_chunked_dataset_upload(name: str, upload_id: str)
+```
+
+
+
+
+
+
+---
+
+<a href="../../../../../../app/routers/datasets.py#L230"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `get_dataset_files`
 
@@ -104,7 +188,7 @@ get_dataset_files(name: str)
 
 ---
 
-<a href="../../../../../../app/routers/datasets.py#L168"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/routers/datasets.py#L264"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `get_dataset_labels`
 
@@ -119,7 +203,7 @@ get_dataset_labels(name: str)
 
 ---
 
-<a href="../../../../../../app/routers/datasets.py#L180"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/routers/datasets.py#L276"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `update_dataset_labels`
 
@@ -134,7 +218,7 @@ update_dataset_labels(name: str, labelsmap: List[dict])
 
 ---
 
-<a href="../../../../../../app/routers/datasets.py#L191"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/routers/datasets.py#L287"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `update_worklist_mode`
 
@@ -149,7 +233,7 @@ update_worklist_mode(name: str, body: WorklistModeUpdate)
 
 ---
 
-<a href="../../../../../../app/routers/datasets.py#L205"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/routers/datasets.py#L301"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `get_survey_schema`
 
@@ -164,7 +248,7 @@ get_survey_schema(name: str)
 
 ---
 
-<a href="../../../../../../app/routers/datasets.py#L214"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/routers/datasets.py#L310"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `update_survey_schema`
 
@@ -179,7 +263,7 @@ update_survey_schema(name: str, body: dict)
 
 ---
 
-<a href="../../../../../../app/routers/datasets.py#L225"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/routers/datasets.py#L321"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `validate_formio_submission`
 
@@ -194,7 +278,7 @@ validate_formio_submission(schema_components: list, submission_data: dict)
 
 ---
 
-<a href="../../../../../../app/routers/datasets.py#L249"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/routers/datasets.py#L345"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `get_survey_response`
 
@@ -214,7 +298,7 @@ get_survey_response(
 
 ---
 
-<a href="../../../../../../app/routers/datasets.py#L276"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/routers/datasets.py#L372"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `submit_survey_response`
 
@@ -235,7 +319,7 @@ submit_survey_response(
 
 ---
 
-<a href="../../../../../../app/routers/datasets.py#L327"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/routers/datasets.py#L423"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `download_all_survey_responses`
 
