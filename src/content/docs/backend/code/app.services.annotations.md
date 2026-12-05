@@ -78,7 +78,7 @@ load_workitem(token: str, workitem: AnnotatorWorkItem)
 
 ---
 
-<a href="../../../../../../app/services/annotations.py#L210"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
+<a href="../../../../../../app/services/annotations.py#L200"><img align="right" style="float:right;" src="https://img.shields.io/badge/-source-cccccc?style=flat-square"></a>
 
 ## <kbd>function</kbd> `load_case_workitem`
 
